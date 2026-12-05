@@ -211,7 +211,7 @@
         "source": "github",
         "repo": "MicheDada21/ideal-customer-profile"
       },
-      "description": "Distills any text about a person into a first-person introduction that a company reads as its ideal customer profile, in the company's own tone of voice. Use when pitching yourself or a client to a company.",
+      "description": "Pitches a person to a company as its ideal customer, first-person and in the company's voice, from any text about them. Use when pitching yourself or a client, or applying to a beta or partner program.",
       "homepage": "https://www.cryptohelvetia.com/ch-labs/prompt-library/skills/ideal-customer-profile"
     }
   ]
