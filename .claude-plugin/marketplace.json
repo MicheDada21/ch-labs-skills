@@ -204,6 +204,15 @@
       },
       "description": "Subtracts slop from a repository, from dead code and stacked workarounds to stale agent docs, in small batches that keep behavior, then adds guardrails. Use when refactoring a repo or cleaning up after agents.",
       "homepage": "https://www.cryptohelvetia.com/ch-labs/prompt-library/skills/unslop-ai-manifesto"
+    },
+    {
+      "name": "ideal-customer-profile",
+      "source": {
+        "source": "github",
+        "repo": "MicheDada21/ideal-customer-profile"
+      },
+      "description": "Distills any text about a person into a first-person introduction that a company reads as its ideal customer profile, in the company's own tone of voice. Use when pitching yourself or a client to a company.",
+      "homepage": "https://www.cryptohelvetia.com/ch-labs/prompt-library/skills/ideal-customer-profile"
     }
   ]
 }

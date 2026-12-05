@@ -37,6 +37,7 @@ Al posto di `riassumi-preservando-linguaggio` metti il nome della skill che ti s
 | [sorting-screen-basic](https://github.com/MicheDada21/sorting-screen-basic) | Ordina screenshot e altre immagini in tre gruppi secondo il ruolo del testo. Separa le immagini di solo testo, quelle con scritte secondarie o assenti e quelle con scritte in primo piano. |
 | [grilling-gamified-widget](https://github.com/MicheDada21/grilling-gamified-widget) | Crea un widget di domande con grafica da gioco interattivo: domande fondate sul contesto, reazioni visive a ogni risposta, progresso sempre in vista e sblocchi reali. |
 | [unslop-ai-manifesto](https://github.com/MicheDada21/unslop-ai-manifesto) | Sottrae lo slop da un repository, dal codice morto ai workaround alle istruzioni per agenti superate, in piccoli lotti che non cambiano il comportamento, poi aggiunge controlli automatici. |
+| [ideal-customer-profile](https://github.com/MicheDada21/ideal-customer-profile) | Estrae da un testo qualunque su una persona i fatti che un'azienda cerca nel suo cliente ideale e li scrive in una presentazione in prima persona, con il tone of voice dell'azienda. |
 
 Ogni repo spiega i propri requisiti. Le pagine della libreria su cryptohelvetia.com restano il riferimento per il testo di ogni skill.
 
